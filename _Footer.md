@@ -3,6 +3,6 @@
 - [Email](mailto:support@direwolfdesign.co)
 
 ### Support Us
-- [Buy us a coffee on Ko-Fi](https://ko-fi.com/direwolfdesign)
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/R6R640ZDZ)
 
 © 2021 Direwolf Design. All Rights Reserved
